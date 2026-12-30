@@ -1,0 +1,402 @@
+输入密码[HARDWARE-CHECK] {"pci_device": "0000:01:00.0", "pci_command": "0x6", "registers": {"0x34": "0x2000200", "0x38": "0x100001", "0x50004": "0x0", "0x60000": "0x0"}, "status": "PASS"}
+[CL] cmpl_status_th0 pid=321 -> FIFO 99
+[CL] irq/154-xdma pid=323 -> FIFO 99
+[CAPTURE-ONLY] start pid=8086 geometry=512x512 bits=16 taps=1 mode=0 fifo_frames=4 frames=720000 timeout_s=4200 csv=/home/keqi/cl_capture_original/results/1hour-preview/frames.csv main_policy=OTHER main_priority=0 sdi=off raw_save=off
+[CL] 队列缓冲已锁进内存，2097152 字节
+[CL] DMA 缓冲已锁进内存，524288 字节 x 8
+[FPGA-PROFILE] acq4 independent SDI output=1 base=0x10000 DDR=0x18000000 GPIO=0x10 bytes=4147200 event=/dev/xdma0_events_3
+[SDI] image_init: cam=512x512 taps=1 -> cam_bytes=524288, sdi=1920x1080 video_bytes=4147200 (port deferred)
+[CL] xdma 中断 154 绑到 CPU6
+[CL] 已有线程离开 CPU6，共 3 个
+[CL] event_up 绑到 CPU6
+[CL] event_up 醒来后立刻 DMA
+[CL] event_up wait_us=250 mode=bounded_ppoll_and_status
+[CL] cl_copy 绑到 CPU7
+[SDI] event_down thread started (/dev/xdma0_events_3)
+[SDI] profile=acq4 enabled=0 output=1 gpio=0x2 output_mask=0x10 CL-input=on
+xdma_capture_arm_port: port armed epoch=1 drop=8 (CL-DROP stats reset)
+xdma_capture_prepare_start: cold start armed
+________________________________________
+[SDI] 已关闭，只采集 CameraLink（QTRACKER_SDI=0）
+[CL] cl_consumer requested_cpu=4 requested_policy=FIFO requested_priority=99 name_rc=0(ok) affinity_set_rc=0(ok) sched_set_rc=0(ok) actual_policy=1 actual_priority=99 actual_cpus=4 sched_get_rc=0(ok) affinity_get_rc=0(ok) status=ok
+QStandardPaths: wrong ownership on runtime directory /run/user/1000, 1000 instead of 0
+[CL-CTR] 像素(0,0)=32382 (0,1)=0
+[CL-CTR] 相对上一帧变化: (0,2)8->9
+
+[CL-CTR] 相对上一帧变化: (0,2)9->10
+[CL-CTR] 帧序号锁定在像素(0,2)
+
+libGL error: failed to create dri screen
+libGL error: failed to load driver: rockchip
+libGL error: failed to create dri screen
+libGL error: failed to load driver: rockchip
+[CAPTURE-ONLY] 预览窗口已开，大约每秒 30 张，不跑跟踪和网络
+[CAPTURE-ONLY] 预览拉伸 10..501 中心像素=256
+[CL-B2] 连续 256 帧的第3字节: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[CL-B2] 这 256 帧第3字节相同，第一帧=0x00
+[CAPTURE-ONLY] progress records=1973 seen=1975 counter_ready=1 plus_one=1972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=3973 seen=3975 counter_ready=1 plus_one=3972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=5973 seen=5975 counter_ready=1 plus_one=5972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=7973 seen=7975 counter_ready=1 plus_one=7972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=9973 seen=9975 counter_ready=1 plus_one=9972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=11973 seen=11975 counter_ready=1 plus_one=11972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=13973 seen=13975 counter_ready=1 plus_one=13972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=15973 seen=15975 counter_ready=1 plus_one=15972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=17973 seen=17975 counter_ready=1 plus_one=17972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=19973 seen=19975 counter_ready=1 plus_one=19972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1349
+[CAPTURE-ONLY] progress records=21973 seen=21975 counter_ready=1 plus_one=21972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=23973 seen=23975 counter_ready=1 plus_one=23972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=25973 seen=25975 counter_ready=1 plus_one=25972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=27984 seen=27986 counter_ready=1 plus_one=27983 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=29994 seen=29996 counter_ready=1 plus_one=29993 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=32006 seen=32008 counter_ready=1 plus_one=32005 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=34016 seen=34018 counter_ready=1 plus_one=34015 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=36027 seen=36029 counter_ready=1 plus_one=36026 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=38040 seen=38042 counter_ready=1 plus_one=38039 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=40048 seen=40050 counter_ready=1 plus_one=40047 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=42058 seen=42060 counter_ready=1 plus_one=42057 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=44064 seen=44066 counter_ready=1 plus_one=44063 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=46073 seen=46075 counter_ready=1 plus_one=46072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=48073 seen=48075 counter_ready=1 plus_one=48072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=50073 seen=50075 counter_ready=1 plus_one=50072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=52073 seen=52075 counter_ready=1 plus_one=52072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=54073 seen=54075 counter_ready=1 plus_one=54072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=56073 seen=56075 counter_ready=1 plus_one=56072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=58073 seen=58075 counter_ready=1 plus_one=58072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=60073 seen=60075 counter_ready=1 plus_one=60072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=62073 seen=62075 counter_ready=1 plus_one=62072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=64073 seen=64075 counter_ready=1 plus_one=64072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=66073 seen=66075 counter_ready=1 plus_one=66072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=68073 seen=68075 counter_ready=1 plus_one=68072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=70073 seen=70075 counter_ready=1 plus_one=70072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=72073 seen=72075 counter_ready=1 plus_one=72072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=74073 seen=74075 counter_ready=1 plus_one=74072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=76073 seen=76075 counter_ready=1 plus_one=76072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=78073 seen=78075 counter_ready=1 plus_one=78072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=80073 seen=80075 counter_ready=1 plus_one=80072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=82073 seen=82075 counter_ready=1 plus_one=82072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=84073 seen=84075 counter_ready=1 plus_one=84072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=86073 seen=86075 counter_ready=1 plus_one=86072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=88073 seen=88075 counter_ready=1 plus_one=88072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=90073 seen=90075 counter_ready=1 plus_one=90072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=92089 seen=92091 counter_ready=1 plus_one=92088 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=94101 seen=94103 counter_ready=1 plus_one=94100 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=96111 seen=96113 counter_ready=1 plus_one=96110 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=98122 seen=98124 counter_ready=1 plus_one=98121 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=100134 seen=100136 counter_ready=1 plus_one=100133 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=102143 seen=102145 counter_ready=1 plus_one=102142 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=104155 seen=104157 counter_ready=1 plus_one=104154 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=106164 seen=106166 counter_ready=1 plus_one=106163 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=108173 seen=108175 counter_ready=1 plus_one=108172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=110173 seen=110175 counter_ready=1 plus_one=110172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=112173 seen=112175 counter_ready=1 plus_one=112172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=114173 seen=114175 counter_ready=1 plus_one=114172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=116173 seen=116175 counter_ready=1 plus_one=116172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=118173 seen=118175 counter_ready=1 plus_one=118172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=120173 seen=120175 counter_ready=1 plus_one=120172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=122173 seen=122175 counter_ready=1 plus_one=122172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=124173 seen=124175 counter_ready=1 plus_one=124172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=126173 seen=126175 counter_ready=1 plus_one=126172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=128173 seen=128175 counter_ready=1 plus_one=128172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=130173 seen=130175 counter_ready=1 plus_one=130172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=132173 seen=132175 counter_ready=1 plus_one=132172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=134173 seen=134175 counter_ready=1 plus_one=134172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=136173 seen=136175 counter_ready=1 plus_one=136172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=138173 seen=138175 counter_ready=1 plus_one=138172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=140173 seen=140175 counter_ready=1 plus_one=140172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=142173 seen=142175 counter_ready=1 plus_one=142172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=144173 seen=144175 counter_ready=1 plus_one=144172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=146173 seen=146175 counter_ready=1 plus_one=146172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=148173 seen=148175 counter_ready=1 plus_one=148172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=150173 seen=150175 counter_ready=1 plus_one=150172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=152173 seen=152175 counter_ready=1 plus_one=152172 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=154186 seen=154188 counter_ready=1 plus_one=154185 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=156196 seen=156198 counter_ready=1 plus_one=156195 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=158209 seen=158211 counter_ready=1 plus_one=158208 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=160218 seen=160220 counter_ready=1 plus_one=160217 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=162228 seen=162230 counter_ready=1 plus_one=162227 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=164239 seen=164241 counter_ready=1 plus_one=164238 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=166250 seen=166252 counter_ready=1 plus_one=166249 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=168260 seen=168262 counter_ready=1 plus_one=168259 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=170273 seen=170275 counter_ready=1 plus_one=170272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=172273 seen=172275 counter_ready=1 plus_one=172272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=174273 seen=174275 counter_ready=1 plus_one=174272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=176273 seen=176275 counter_ready=1 plus_one=176272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=178273 seen=178275 counter_ready=1 plus_one=178272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=180273 seen=180275 counter_ready=1 plus_one=180272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=182273 seen=182275 counter_ready=1 plus_one=182272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=184273 seen=184275 counter_ready=1 plus_one=184272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=186273 seen=186275 counter_ready=1 plus_one=186272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=188273 seen=188275 counter_ready=1 plus_one=188272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=190273 seen=190275 counter_ready=1 plus_one=190272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=192273 seen=192275 counter_ready=1 plus_one=192272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=194273 seen=194275 counter_ready=1 plus_one=194272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=196273 seen=196275 counter_ready=1 plus_one=196272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=198273 seen=198275 counter_ready=1 plus_one=198272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=200273 seen=200275 counter_ready=1 plus_one=200272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=202273 seen=202275 counter_ready=1 plus_one=202272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=204273 seen=204275 counter_ready=1 plus_one=204272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=206273 seen=206275 counter_ready=1 plus_one=206272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=208273 seen=208275 counter_ready=1 plus_one=208272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=210273 seen=210275 counter_ready=1 plus_one=210272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=212273 seen=212275 counter_ready=1 plus_one=212272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=214273 seen=214275 counter_ready=1 plus_one=214272 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=216286 seen=216288 counter_ready=1 plus_one=216285 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=218294 seen=218296 counter_ready=1 plus_one=218293 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=220303 seen=220305 counter_ready=1 plus_one=220302 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=222316 seen=222318 counter_ready=1 plus_one=222315 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=224319 seen=224321 counter_ready=1 plus_one=224318 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=226335 seen=226337 counter_ready=1 plus_one=226334 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=228345 seen=228347 counter_ready=1 plus_one=228344 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=230356 seen=230358 counter_ready=1 plus_one=230355 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=232368 seen=232370 counter_ready=1 plus_one=232367 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=234373 seen=234375 counter_ready=1 plus_one=234372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=236373 seen=236375 counter_ready=1 plus_one=236372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=238373 seen=238375 counter_ready=1 plus_one=238372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=240373 seen=240375 counter_ready=1 plus_one=240372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=242373 seen=242375 counter_ready=1 plus_one=242372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=244373 seen=244375 counter_ready=1 plus_one=244372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=246373 seen=246375 counter_ready=1 plus_one=246372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=248373 seen=248375 counter_ready=1 plus_one=248372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=250373 seen=250375 counter_ready=1 plus_one=250372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=252373 seen=252375 counter_ready=1 plus_one=252372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=254373 seen=254375 counter_ready=1 plus_one=254372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=256373 seen=256375 counter_ready=1 plus_one=256372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=258373 seen=258375 counter_ready=1 plus_one=258372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=260373 seen=260375 counter_ready=1 plus_one=260372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=262373 seen=262375 counter_ready=1 plus_one=262372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=264373 seen=264375 counter_ready=1 plus_one=264372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=266373 seen=266375 counter_ready=1 plus_one=266372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=268373 seen=268375 counter_ready=1 plus_one=268372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=270373 seen=270375 counter_ready=1 plus_one=270372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=272373 seen=272375 counter_ready=1 plus_one=272372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=274373 seen=274375 counter_ready=1 plus_one=274372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=276373 seen=276375 counter_ready=1 plus_one=276372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=278373 seen=278375 counter_ready=1 plus_one=278372 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=280388 seen=280390 counter_ready=1 plus_one=280387 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=282399 seen=282401 counter_ready=1 plus_one=282398 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=284410 seen=284412 counter_ready=1 plus_one=284409 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=286420 seen=286422 counter_ready=1 plus_one=286419 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=288431 seen=288433 counter_ready=1 plus_one=288430 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=290442 seen=290444 counter_ready=1 plus_one=290441 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=292452 seen=292454 counter_ready=1 plus_one=292451 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=294463 seen=294465 counter_ready=1 plus_one=294462 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=296473 seen=296475 counter_ready=1 plus_one=296472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=298473 seen=298475 counter_ready=1 plus_one=298472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=300473 seen=300475 counter_ready=1 plus_one=300472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=302473 seen=302475 counter_ready=1 plus_one=302472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=304473 seen=304475 counter_ready=1 plus_one=304472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=306473 seen=306475 counter_ready=1 plus_one=306472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=308473 seen=308475 counter_ready=1 plus_one=308472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=310473 seen=310475 counter_ready=1 plus_one=310472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=312473 seen=312475 counter_ready=1 plus_one=312472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=314473 seen=314475 counter_ready=1 plus_one=314472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=316473 seen=316475 counter_ready=1 plus_one=316472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=318473 seen=318475 counter_ready=1 plus_one=318472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=320473 seen=320475 counter_ready=1 plus_one=320472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=322473 seen=322475 counter_ready=1 plus_one=322472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=324473 seen=324475 counter_ready=1 plus_one=324472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=326473 seen=326475 counter_ready=1 plus_one=326472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=328473 seen=328475 counter_ready=1 plus_one=328472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=330473 seen=330475 counter_ready=1 plus_one=330472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=332473 seen=332475 counter_ready=1 plus_one=332472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=334473 seen=334475 counter_ready=1 plus_one=334472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=336473 seen=336475 counter_ready=1 plus_one=336472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=338473 seen=338475 counter_ready=1 plus_one=338472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=340473 seen=340475 counter_ready=1 plus_one=340472 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=342484 seen=342486 counter_ready=1 plus_one=342483 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=344495 seen=344497 counter_ready=1 plus_one=344494 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=346505 seen=346507 counter_ready=1 plus_one=346504 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=348517 seen=348519 counter_ready=1 plus_one=348516 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=350528 seen=350530 counter_ready=1 plus_one=350527 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=352537 seen=352539 counter_ready=1 plus_one=352536 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=354548 seen=354550 counter_ready=1 plus_one=354547 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=356559 seen=356561 counter_ready=1 plus_one=356558 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=358565 seen=358567 counter_ready=1 plus_one=358564 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=360573 seen=360575 counter_ready=1 plus_one=360572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=362573 seen=362575 counter_ready=1 plus_one=362572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=364573 seen=364575 counter_ready=1 plus_one=364572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=366573 seen=366575 counter_ready=1 plus_one=366572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=368573 seen=368575 counter_ready=1 plus_one=368572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=370573 seen=370575 counter_ready=1 plus_one=370572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=372573 seen=372575 counter_ready=1 plus_one=372572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=374573 seen=374575 counter_ready=1 plus_one=374572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=376573 seen=376575 counter_ready=1 plus_one=376572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=378573 seen=378575 counter_ready=1 plus_one=378572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=380573 seen=380575 counter_ready=1 plus_one=380572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=382573 seen=382575 counter_ready=1 plus_one=382572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=384573 seen=384575 counter_ready=1 plus_one=384572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=386573 seen=386575 counter_ready=1 plus_one=386572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=388573 seen=388575 counter_ready=1 plus_one=388572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=390573 seen=390575 counter_ready=1 plus_one=390572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=392573 seen=392575 counter_ready=1 plus_one=392572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=394573 seen=394575 counter_ready=1 plus_one=394572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=396573 seen=396575 counter_ready=1 plus_one=396572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=398573 seen=398575 counter_ready=1 plus_one=398572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=400573 seen=400575 counter_ready=1 plus_one=400572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=402573 seen=402575 counter_ready=1 plus_one=402572 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=404585 seen=404587 counter_ready=1 plus_one=404584 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=406595 seen=406597 counter_ready=1 plus_one=406594 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=408596 seen=408598 counter_ready=1 plus_one=408595 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=410619 seen=410621 counter_ready=1 plus_one=410618 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=412623 seen=412625 counter_ready=1 plus_one=412622 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=414639 seen=414641 counter_ready=1 plus_one=414638 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=416646 seen=416648 counter_ready=1 plus_one=416645 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=418654 seen=418656 counter_ready=1 plus_one=418653 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=420670 seen=420672 counter_ready=1 plus_one=420669 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=422673 seen=422675 counter_ready=1 plus_one=422672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=424673 seen=424675 counter_ready=1 plus_one=424672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=426673 seen=426675 counter_ready=1 plus_one=426672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=428673 seen=428675 counter_ready=1 plus_one=428672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=430673 seen=430675 counter_ready=1 plus_one=430672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=432673 seen=432675 counter_ready=1 plus_one=432672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=434673 seen=434675 counter_ready=1 plus_one=434672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=436673 seen=436675 counter_ready=1 plus_one=436672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=438673 seen=438675 counter_ready=1 plus_one=438672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=440673 seen=440675 counter_ready=1 plus_one=440672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=442673 seen=442675 counter_ready=1 plus_one=442672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=444673 seen=444675 counter_ready=1 plus_one=444672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=446673 seen=446675 counter_ready=1 plus_one=446672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=448673 seen=448675 counter_ready=1 plus_one=448672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=450673 seen=450675 counter_ready=1 plus_one=450672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=452673 seen=452675 counter_ready=1 plus_one=452672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=454673 seen=454675 counter_ready=1 plus_one=454672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=456673 seen=456675 counter_ready=1 plus_one=456672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=458673 seen=458675 counter_ready=1 plus_one=458672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=460673 seen=460675 counter_ready=1 plus_one=460672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=462673 seen=462675 counter_ready=1 plus_one=462672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=464673 seen=464675 counter_ready=1 plus_one=464672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=466673 seen=466675 counter_ready=1 plus_one=466672 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=468680 seen=468682 counter_ready=1 plus_one=468679 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=470691 seen=470693 counter_ready=1 plus_one=470690 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=472696 seen=472698 counter_ready=1 plus_one=472695 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=474712 seen=474714 counter_ready=1 plus_one=474711 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=476723 seen=476725 counter_ready=1 plus_one=476722 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=478734 seen=478736 counter_ready=1 plus_one=478733 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=480743 seen=480745 counter_ready=1 plus_one=480742 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=482754 seen=482756 counter_ready=1 plus_one=482753 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=484765 seen=484767 counter_ready=1 plus_one=484764 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=486773 seen=486775 counter_ready=1 plus_one=486772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=488773 seen=488775 counter_ready=1 plus_one=488772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=490773 seen=490775 counter_ready=1 plus_one=490772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=492773 seen=492775 counter_ready=1 plus_one=492772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=494773 seen=494775 counter_ready=1 plus_one=494772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=496773 seen=496775 counter_ready=1 plus_one=496772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=498773 seen=498775 counter_ready=1 plus_one=498772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=500773 seen=500775 counter_ready=1 plus_one=500772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=502773 seen=502775 counter_ready=1 plus_one=502772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=504773 seen=504775 counter_ready=1 plus_one=504772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=506773 seen=506775 counter_ready=1 plus_one=506772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=508773 seen=508775 counter_ready=1 plus_one=508772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=510773 seen=510775 counter_ready=1 plus_one=510772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=512773 seen=512775 counter_ready=1 plus_one=512772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=514773 seen=514775 counter_ready=1 plus_one=514772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=516773 seen=516775 counter_ready=1 plus_one=516772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=518773 seen=518775 counter_ready=1 plus_one=518772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=520773 seen=520775 counter_ready=1 plus_one=520772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=522773 seen=522775 counter_ready=1 plus_one=522772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=524773 seen=524775 counter_ready=1 plus_one=524772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=526773 seen=526775 counter_ready=1 plus_one=526772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=528773 seen=528775 counter_ready=1 plus_one=528772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=530773 seen=530775 counter_ready=1 plus_one=530772 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=532782 seen=532784 counter_ready=1 plus_one=532781 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=534792 seen=534794 counter_ready=1 plus_one=534791 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=536803 seen=536805 counter_ready=1 plus_one=536802 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=538817 seen=538819 counter_ready=1 plus_one=538816 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=540819 seen=540821 counter_ready=1 plus_one=540818 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=542835 seen=542837 counter_ready=1 plus_one=542834 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=544845 seen=544847 counter_ready=1 plus_one=544844 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=546856 seen=546858 counter_ready=1 plus_one=546855 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=548867 seen=548869 counter_ready=1 plus_one=548866 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=550873 seen=550875 counter_ready=1 plus_one=550872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=552873 seen=552875 counter_ready=1 plus_one=552872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=554873 seen=554875 counter_ready=1 plus_one=554872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=556873 seen=556875 counter_ready=1 plus_one=556872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=558873 seen=558875 counter_ready=1 plus_one=558872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=560873 seen=560875 counter_ready=1 plus_one=560872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=562873 seen=562875 counter_ready=1 plus_one=562872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=564873 seen=564875 counter_ready=1 plus_one=564872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=566873 seen=566875 counter_ready=1 plus_one=566872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=568873 seen=568875 counter_ready=1 plus_one=568872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=570873 seen=570875 counter_ready=1 plus_one=570872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=572873 seen=572875 counter_ready=1 plus_one=572872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=574873 seen=574875 counter_ready=1 plus_one=574872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=576873 seen=576875 counter_ready=1 plus_one=576872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=578873 seen=578875 counter_ready=1 plus_one=578872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=580873 seen=580875 counter_ready=1 plus_one=580872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=582873 seen=582875 counter_ready=1 plus_one=582872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=584873 seen=584875 counter_ready=1 plus_one=584872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=586873 seen=586875 counter_ready=1 plus_one=586872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=588873 seen=588875 counter_ready=1 plus_one=588872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=590873 seen=590875 counter_ready=1 plus_one=590872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=592873 seen=592875 counter_ready=1 plus_one=592872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=594873 seen=594875 counter_ready=1 plus_one=594872 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=596886 seen=596888 counter_ready=1 plus_one=596885 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=598897 seen=598899 counter_ready=1 plus_one=598896 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=600907 seen=600909 counter_ready=1 plus_one=600906 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=602918 seen=602920 counter_ready=1 plus_one=602917 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=604928 seen=604930 counter_ready=1 plus_one=604927 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=606939 seen=606941 counter_ready=1 plus_one=606938 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=608949 seen=608951 counter_ready=1 plus_one=608948 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=610957 seen=610959 counter_ready=1 plus_one=610956 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=612965 seen=612967 counter_ready=1 plus_one=612964 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=614973 seen=614975 counter_ready=1 plus_one=614972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=616973 seen=616975 counter_ready=1 plus_one=616972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=618973 seen=618975 counter_ready=1 plus_one=618972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=620973 seen=620975 counter_ready=1 plus_one=620972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=622973 seen=622975 counter_ready=1 plus_one=622972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=624973 seen=624975 counter_ready=1 plus_one=624972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=626973 seen=626975 counter_ready=1 plus_one=626972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=628973 seen=628975 counter_ready=1 plus_one=628972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=630973 seen=630975 counter_ready=1 plus_one=630972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=632973 seen=632975 counter_ready=1 plus_one=632972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=634973 seen=634975 counter_ready=1 plus_one=634972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=636973 seen=636975 counter_ready=1 plus_one=636972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=638973 seen=638975 counter_ready=1 plus_one=638972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=640973 seen=640975 counter_ready=1 plus_one=640972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=642973 seen=642975 counter_ready=1 plus_one=642972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=644973 seen=644975 counter_ready=1 plus_one=644972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=646973 seen=646975 counter_ready=1 plus_one=646972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=648973 seen=648975 counter_ready=1 plus_one=648972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=650973 seen=650975 counter_ready=1 plus_one=650972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=652973 seen=652975 counter_ready=1 plus_one=652972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=654973 seen=654975 counter_ready=1 plus_one=654972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=656973 seen=656975 counter_ready=1 plus_one=656972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=658973 seen=658975 counter_ready=1 plus_one=658972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=660991 seen=660993 counter_ready=1 plus_one=660990 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=663000 seen=663002 counter_ready=1 plus_one=662999 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=665011 seen=665013 counter_ready=1 plus_one=665010 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=667020 seen=667022 counter_ready=1 plus_one=667019 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=669033 seen=669035 counter_ready=1 plus_one=669032 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=671044 seen=671046 counter_ready=1 plus_one=671043 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=673053 seen=673055 counter_ready=1 plus_one=673052 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=675064 seen=675066 counter_ready=1 plus_one=675063 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=677072 seen=677074 counter_ready=1 plus_one=677071 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=679073 seen=679075 counter_ready=1 plus_one=679072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=681073 seen=681075 counter_ready=1 plus_one=681072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=683073 seen=683075 counter_ready=1 plus_one=683072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=685073 seen=685075 counter_ready=1 plus_one=685072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=687073 seen=687075 counter_ready=1 plus_one=687072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=689073 seen=689075 counter_ready=1 plus_one=689072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=691073 seen=691075 counter_ready=1 plus_one=691072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=693073 seen=693075 counter_ready=1 plus_one=693072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=695073 seen=695075 counter_ready=1 plus_one=695072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=697073 seen=697075 counter_ready=1 plus_one=697072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=699073 seen=699075 counter_ready=1 plus_one=699072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=701073 seen=701075 counter_ready=1 plus_one=701072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=703073 seen=703075 counter_ready=1 plus_one=703072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=705073 seen=705075 counter_ready=1 plus_one=705072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=707073 seen=707075 counter_ready=1 plus_one=707072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=709073 seen=709075 counter_ready=1 plus_one=709072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=711073 seen=711075 counter_ready=1 plus_one=711072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=713073 seen=713075 counter_ready=1 plus_one=713072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=715073 seen=715075 counter_ready=1 plus_one=715072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=717073 seen=717075 counter_ready=1 plus_one=717072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+[CAPTURE-ONLY] progress records=719073 seen=719075 counter_ready=1 plus_one=719072 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476
+xdma_capture_request_shutdown: request FPGA CameraLink shutdown
+[CL] event_up summary wait_us=250 poll_waits=12769313 timeouts=12049870 timeout_ready=477 direct_ready=136 event_reads=719443 poll_errors=0
+join_capture_thread: event_down join timeout, trying cancel
+join_capture_thread: event_down joined after cancel
+xdma_app_stop 3266
+xdma_app_stop 3303
+[CAPTURE-ONLY] result status=PASS exit_code=0 prepare_rc=0 requested=720000 records=720000 seen=720049 counter_wait_frames=2 counter_ready=1 counter_byte_offset=4 plus_one=719999 forward_missing=0 duplicates=0 backwards=0 malformed=0 clock_errors=0 fifo_drop=0 dma_fail=0 dma_us_peak=1476 workers_clean=1 csv_ok=1 signal=0 timeout=0 elapsed_s=3602.067705

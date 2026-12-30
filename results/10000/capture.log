@@ -1,0 +1,39 @@
+[HARDWARE-CHECK] {"pci_device": "0000:01:00.0", "pci_command": "0x6", "registers": {"0x34": "0x2000200", "0x38": "0x100001", "0x50004": "0x0", "0x60000": "0x0"}, "status": "PASS"}
+[CAPTURE-ONLY] start pid=5702 geometry=512x512 bits=16 taps=1 mode=0 fifo_frames=4 frames=10000 timeout_s=100 csv=/home/keqi/cl_capture_original/results/10000/frames.csv main_policy=OTHER main_priority=0 sdi=off raw_save=off
+[CL] 队列缓冲已锁进内存，2097152 字节
+[CL] DMA 缓冲已锁进内存，524288 字节 x 8
+[FPGA-PROFILE] acq4 independent SDI output=1 base=0x10000 DDR=0x18000000 GPIO=0x10 bytes=4147200 event=/dev/xdma0_events_3
+[SDI] image_init: cam=512x512 taps=1 -> cam_bytes=524288, sdi=1920x1080 video_bytes=4147200 (port deferred)
+[CL] xdma 中断 154 绑到 CPU6
+[CL] 已有线程离开 CPU6，共 3 个
+[SDI] event_down thread started (/dev/xdma0_events_3)
+[CL] event_up 绑到 CPU6
+[CL] event_up 醒来后立刻 DMA
+[CL] event_up wait_us=250 mode=bounded_ppoll_and_status
+[CL] cl_copy 绑到 CPU7
+[SDI] profile=acq4 enabled=0 output=1 gpio=0x2 output_mask=0x10 CL-input=on
+xdma_capture_arm_port: port armed epoch=1 drop=8 (CL-DROP stats reset)
+xdma_capture_prepare_start: cold start armed
+________________________________________
+[SDI] 已关闭，只采集 CameraLink（QTRACKER_SDI=0）
+[CL] cl_consumer requested_cpu=4 requested_policy=FIFO requested_priority=10 name_rc=0(ok) affinity_set_rc=0(ok) sched_set_rc=0(ok) actual_policy=1 actual_priority=10 actual_cpus=4 sched_get_rc=0(ok) affinity_get_rc=0(ok) status=ok
+[CL-CTR] 像素(0,0)=32382 (0,1)=0
+[CL-CTR] 相对上一帧变化: (0,2)8->9
+
+[CL-CTR] 相对上一帧变化: (0,2)9->10
+[CL-CTR] 帧序号锁定在像素(0,2)
+
+[CL-B2] 连续 256 帧的第3字节: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[CL-B2] 这 256 帧第3字节相同，第一帧=0x00
+[CAPTURE-ONLY] progress records=1973 seen=1975 counter_ready=1 plus_one=1972 forward_missing=0 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=767
+[CAPTURE-ONLY] progress records=3972 seen=3974 counter_ready=1 plus_one=3970 forward_missing=1 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=3881
+[CAPTURE-ONLY] progress records=5972 seen=5974 counter_ready=1 plus_one=5970 forward_missing=1 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=3881
+[CAPTURE-ONLY] progress records=7972 seen=7974 counter_ready=1 plus_one=7970 forward_missing=1 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=3881
+[CAPTURE-ONLY] progress records=9972 seen=9974 counter_ready=1 plus_one=9970 forward_missing=1 duplicates=0 backwards=0 malformed=0 fifo_drop=0 dma_fail=0 dma_us_peak=3881
+xdma_capture_request_shutdown: request FPGA CameraLink shutdown
+[CL] event_up summary wait_us=250 poll_waits=179024 timeouts=169014 timeout_ready=2 direct_ready=2 event_reads=10009 poll_errors=0
+join_capture_thread: event_down join timeout, trying cancel
+join_capture_thread: event_down joined after cancel
+xdma_app_stop 3266
+xdma_app_stop 3303
+[CAPTURE-ONLY] result status=FAIL exit_code=6 prepare_rc=0 requested=10000 records=10000 seen=10002 counter_wait_frames=2 counter_ready=1 counter_byte_offset=4 plus_one=9998 forward_missing=1 duplicates=0 backwards=0 malformed=0 clock_errors=0 fifo_drop=0 dma_fail=0 dma_us_peak=3881 workers_clean=1 csv_ok=1 signal=0 timeout=0 elapsed_s=51.403471

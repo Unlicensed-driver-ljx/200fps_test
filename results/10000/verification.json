@@ -1,0 +1,1425 @@
+{
+  "passed": false,
+  "input": "/home/keqi/cl_capture_original/results/10000/frames.csv",
+  "expected_records": 10000,
+  "records": 10000,
+  "first_counter": 10,
+  "last_counter": 10010,
+  "first_timestamp_ns": 1823599370160,
+  "last_timestamp_ns": 1873599277283,
+  "duration_ns": 49999907123,
+  "duration_s": 49.999907123,
+  "consecutive_steps": 9998,
+  "wraps_65535_to_0": 0,
+  "expected_wraps": 0,
+  "error_count": 6557,
+  "error_counts": {
+    "modular_sequence_mismatch": 6556,
+    "nonconsecutive_step": 1
+  },
+  "errors": [
+    {
+      "kind": "nonconsecutive_step",
+      "index": 3444,
+      "previous": 3453,
+      "actual": 3455,
+      "observed_delta": 2,
+      "csv_line": 3446
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3444,
+      "expected": 3454,
+      "actual": 3455,
+      "csv_line": 3446
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3445,
+      "expected": 3455,
+      "actual": 3456,
+      "csv_line": 3447
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3446,
+      "expected": 3456,
+      "actual": 3457,
+      "csv_line": 3448
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3447,
+      "expected": 3457,
+      "actual": 3458,
+      "csv_line": 3449
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3448,
+      "expected": 3458,
+      "actual": 3459,
+      "csv_line": 3450
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3449,
+      "expected": 3459,
+      "actual": 3460,
+      "csv_line": 3451
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3450,
+      "expected": 3460,
+      "actual": 3461,
+      "csv_line": 3452
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3451,
+      "expected": 3461,
+      "actual": 3462,
+      "csv_line": 3453
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3452,
+      "expected": 3462,
+      "actual": 3463,
+      "csv_line": 3454
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3453,
+      "expected": 3463,
+      "actual": 3464,
+      "csv_line": 3455
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3454,
+      "expected": 3464,
+      "actual": 3465,
+      "csv_line": 3456
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3455,
+      "expected": 3465,
+      "actual": 3466,
+      "csv_line": 3457
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3456,
+      "expected": 3466,
+      "actual": 3467,
+      "csv_line": 3458
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3457,
+      "expected": 3467,
+      "actual": 3468,
+      "csv_line": 3459
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3458,
+      "expected": 3468,
+      "actual": 3469,
+      "csv_line": 3460
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3459,
+      "expected": 3469,
+      "actual": 3470,
+      "csv_line": 3461
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3460,
+      "expected": 3470,
+      "actual": 3471,
+      "csv_line": 3462
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3461,
+      "expected": 3471,
+      "actual": 3472,
+      "csv_line": 3463
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3462,
+      "expected": 3472,
+      "actual": 3473,
+      "csv_line": 3464
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3463,
+      "expected": 3473,
+      "actual": 3474,
+      "csv_line": 3465
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3464,
+      "expected": 3474,
+      "actual": 3475,
+      "csv_line": 3466
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3465,
+      "expected": 3475,
+      "actual": 3476,
+      "csv_line": 3467
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3466,
+      "expected": 3476,
+      "actual": 3477,
+      "csv_line": 3468
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3467,
+      "expected": 3477,
+      "actual": 3478,
+      "csv_line": 3469
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3468,
+      "expected": 3478,
+      "actual": 3479,
+      "csv_line": 3470
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3469,
+      "expected": 3479,
+      "actual": 3480,
+      "csv_line": 3471
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3470,
+      "expected": 3480,
+      "actual": 3481,
+      "csv_line": 3472
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3471,
+      "expected": 3481,
+      "actual": 3482,
+      "csv_line": 3473
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3472,
+      "expected": 3482,
+      "actual": 3483,
+      "csv_line": 3474
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3473,
+      "expected": 3483,
+      "actual": 3484,
+      "csv_line": 3475
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3474,
+      "expected": 3484,
+      "actual": 3485,
+      "csv_line": 3476
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3475,
+      "expected": 3485,
+      "actual": 3486,
+      "csv_line": 3477
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3476,
+      "expected": 3486,
+      "actual": 3487,
+      "csv_line": 3478
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3477,
+      "expected": 3487,
+      "actual": 3488,
+      "csv_line": 3479
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3478,
+      "expected": 3488,
+      "actual": 3489,
+      "csv_line": 3480
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3479,
+      "expected": 3489,
+      "actual": 3490,
+      "csv_line": 3481
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3480,
+      "expected": 3490,
+      "actual": 3491,
+      "csv_line": 3482
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3481,
+      "expected": 3491,
+      "actual": 3492,
+      "csv_line": 3483
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3482,
+      "expected": 3492,
+      "actual": 3493,
+      "csv_line": 3484
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3483,
+      "expected": 3493,
+      "actual": 3494,
+      "csv_line": 3485
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3484,
+      "expected": 3494,
+      "actual": 3495,
+      "csv_line": 3486
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3485,
+      "expected": 3495,
+      "actual": 3496,
+      "csv_line": 3487
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3486,
+      "expected": 3496,
+      "actual": 3497,
+      "csv_line": 3488
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3487,
+      "expected": 3497,
+      "actual": 3498,
+      "csv_line": 3489
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3488,
+      "expected": 3498,
+      "actual": 3499,
+      "csv_line": 3490
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3489,
+      "expected": 3499,
+      "actual": 3500,
+      "csv_line": 3491
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3490,
+      "expected": 3500,
+      "actual": 3501,
+      "csv_line": 3492
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3491,
+      "expected": 3501,
+      "actual": 3502,
+      "csv_line": 3493
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3492,
+      "expected": 3502,
+      "actual": 3503,
+      "csv_line": 3494
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3493,
+      "expected": 3503,
+      "actual": 3504,
+      "csv_line": 3495
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3494,
+      "expected": 3504,
+      "actual": 3505,
+      "csv_line": 3496
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3495,
+      "expected": 3505,
+      "actual": 3506,
+      "csv_line": 3497
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3496,
+      "expected": 3506,
+      "actual": 3507,
+      "csv_line": 3498
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3497,
+      "expected": 3507,
+      "actual": 3508,
+      "csv_line": 3499
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3498,
+      "expected": 3508,
+      "actual": 3509,
+      "csv_line": 3500
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3499,
+      "expected": 3509,
+      "actual": 3510,
+      "csv_line": 3501
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3500,
+      "expected": 3510,
+      "actual": 3511,
+      "csv_line": 3502
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3501,
+      "expected": 3511,
+      "actual": 3512,
+      "csv_line": 3503
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3502,
+      "expected": 3512,
+      "actual": 3513,
+      "csv_line": 3504
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3503,
+      "expected": 3513,
+      "actual": 3514,
+      "csv_line": 3505
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3504,
+      "expected": 3514,
+      "actual": 3515,
+      "csv_line": 3506
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3505,
+      "expected": 3515,
+      "actual": 3516,
+      "csv_line": 3507
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3506,
+      "expected": 3516,
+      "actual": 3517,
+      "csv_line": 3508
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3507,
+      "expected": 3517,
+      "actual": 3518,
+      "csv_line": 3509
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3508,
+      "expected": 3518,
+      "actual": 3519,
+      "csv_line": 3510
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3509,
+      "expected": 3519,
+      "actual": 3520,
+      "csv_line": 3511
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3510,
+      "expected": 3520,
+      "actual": 3521,
+      "csv_line": 3512
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3511,
+      "expected": 3521,
+      "actual": 3522,
+      "csv_line": 3513
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3512,
+      "expected": 3522,
+      "actual": 3523,
+      "csv_line": 3514
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3513,
+      "expected": 3523,
+      "actual": 3524,
+      "csv_line": 3515
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3514,
+      "expected": 3524,
+      "actual": 3525,
+      "csv_line": 3516
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3515,
+      "expected": 3525,
+      "actual": 3526,
+      "csv_line": 3517
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3516,
+      "expected": 3526,
+      "actual": 3527,
+      "csv_line": 3518
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3517,
+      "expected": 3527,
+      "actual": 3528,
+      "csv_line": 3519
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3518,
+      "expected": 3528,
+      "actual": 3529,
+      "csv_line": 3520
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3519,
+      "expected": 3529,
+      "actual": 3530,
+      "csv_line": 3521
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3520,
+      "expected": 3530,
+      "actual": 3531,
+      "csv_line": 3522
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3521,
+      "expected": 3531,
+      "actual": 3532,
+      "csv_line": 3523
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3522,
+      "expected": 3532,
+      "actual": 3533,
+      "csv_line": 3524
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3523,
+      "expected": 3533,
+      "actual": 3534,
+      "csv_line": 3525
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3524,
+      "expected": 3534,
+      "actual": 3535,
+      "csv_line": 3526
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3525,
+      "expected": 3535,
+      "actual": 3536,
+      "csv_line": 3527
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3526,
+      "expected": 3536,
+      "actual": 3537,
+      "csv_line": 3528
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3527,
+      "expected": 3537,
+      "actual": 3538,
+      "csv_line": 3529
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3528,
+      "expected": 3538,
+      "actual": 3539,
+      "csv_line": 3530
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3529,
+      "expected": 3539,
+      "actual": 3540,
+      "csv_line": 3531
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3530,
+      "expected": 3540,
+      "actual": 3541,
+      "csv_line": 3532
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3531,
+      "expected": 3541,
+      "actual": 3542,
+      "csv_line": 3533
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3532,
+      "expected": 3542,
+      "actual": 3543,
+      "csv_line": 3534
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3533,
+      "expected": 3543,
+      "actual": 3544,
+      "csv_line": 3535
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3534,
+      "expected": 3544,
+      "actual": 3545,
+      "csv_line": 3536
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3535,
+      "expected": 3545,
+      "actual": 3546,
+      "csv_line": 3537
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3536,
+      "expected": 3546,
+      "actual": 3547,
+      "csv_line": 3538
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3537,
+      "expected": 3547,
+      "actual": 3548,
+      "csv_line": 3539
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3538,
+      "expected": 3548,
+      "actual": 3549,
+      "csv_line": 3540
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3539,
+      "expected": 3549,
+      "actual": 3550,
+      "csv_line": 3541
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3540,
+      "expected": 3550,
+      "actual": 3551,
+      "csv_line": 3542
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3541,
+      "expected": 3551,
+      "actual": 3552,
+      "csv_line": 3543
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3542,
+      "expected": 3552,
+      "actual": 3553,
+      "csv_line": 3544
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3543,
+      "expected": 3553,
+      "actual": 3554,
+      "csv_line": 3545
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3544,
+      "expected": 3554,
+      "actual": 3555,
+      "csv_line": 3546
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3545,
+      "expected": 3555,
+      "actual": 3556,
+      "csv_line": 3547
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3546,
+      "expected": 3556,
+      "actual": 3557,
+      "csv_line": 3548
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3547,
+      "expected": 3557,
+      "actual": 3558,
+      "csv_line": 3549
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3548,
+      "expected": 3558,
+      "actual": 3559,
+      "csv_line": 3550
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3549,
+      "expected": 3559,
+      "actual": 3560,
+      "csv_line": 3551
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3550,
+      "expected": 3560,
+      "actual": 3561,
+      "csv_line": 3552
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3551,
+      "expected": 3561,
+      "actual": 3562,
+      "csv_line": 3553
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3552,
+      "expected": 3562,
+      "actual": 3563,
+      "csv_line": 3554
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3553,
+      "expected": 3563,
+      "actual": 3564,
+      "csv_line": 3555
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3554,
+      "expected": 3564,
+      "actual": 3565,
+      "csv_line": 3556
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3555,
+      "expected": 3565,
+      "actual": 3566,
+      "csv_line": 3557
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3556,
+      "expected": 3566,
+      "actual": 3567,
+      "csv_line": 3558
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3557,
+      "expected": 3567,
+      "actual": 3568,
+      "csv_line": 3559
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3558,
+      "expected": 3568,
+      "actual": 3569,
+      "csv_line": 3560
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3559,
+      "expected": 3569,
+      "actual": 3570,
+      "csv_line": 3561
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3560,
+      "expected": 3570,
+      "actual": 3571,
+      "csv_line": 3562
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3561,
+      "expected": 3571,
+      "actual": 3572,
+      "csv_line": 3563
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3562,
+      "expected": 3572,
+      "actual": 3573,
+      "csv_line": 3564
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3563,
+      "expected": 3573,
+      "actual": 3574,
+      "csv_line": 3565
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3564,
+      "expected": 3574,
+      "actual": 3575,
+      "csv_line": 3566
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3565,
+      "expected": 3575,
+      "actual": 3576,
+      "csv_line": 3567
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3566,
+      "expected": 3576,
+      "actual": 3577,
+      "csv_line": 3568
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3567,
+      "expected": 3577,
+      "actual": 3578,
+      "csv_line": 3569
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3568,
+      "expected": 3578,
+      "actual": 3579,
+      "csv_line": 3570
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3569,
+      "expected": 3579,
+      "actual": 3580,
+      "csv_line": 3571
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3570,
+      "expected": 3580,
+      "actual": 3581,
+      "csv_line": 3572
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3571,
+      "expected": 3581,
+      "actual": 3582,
+      "csv_line": 3573
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3572,
+      "expected": 3582,
+      "actual": 3583,
+      "csv_line": 3574
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3573,
+      "expected": 3583,
+      "actual": 3584,
+      "csv_line": 3575
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3574,
+      "expected": 3584,
+      "actual": 3585,
+      "csv_line": 3576
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3575,
+      "expected": 3585,
+      "actual": 3586,
+      "csv_line": 3577
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3576,
+      "expected": 3586,
+      "actual": 3587,
+      "csv_line": 3578
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3577,
+      "expected": 3587,
+      "actual": 3588,
+      "csv_line": 3579
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3578,
+      "expected": 3588,
+      "actual": 3589,
+      "csv_line": 3580
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3579,
+      "expected": 3589,
+      "actual": 3590,
+      "csv_line": 3581
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3580,
+      "expected": 3590,
+      "actual": 3591,
+      "csv_line": 3582
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3581,
+      "expected": 3591,
+      "actual": 3592,
+      "csv_line": 3583
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3582,
+      "expected": 3592,
+      "actual": 3593,
+      "csv_line": 3584
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3583,
+      "expected": 3593,
+      "actual": 3594,
+      "csv_line": 3585
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3584,
+      "expected": 3594,
+      "actual": 3595,
+      "csv_line": 3586
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3585,
+      "expected": 3595,
+      "actual": 3596,
+      "csv_line": 3587
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3586,
+      "expected": 3596,
+      "actual": 3597,
+      "csv_line": 3588
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3587,
+      "expected": 3597,
+      "actual": 3598,
+      "csv_line": 3589
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3588,
+      "expected": 3598,
+      "actual": 3599,
+      "csv_line": 3590
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3589,
+      "expected": 3599,
+      "actual": 3600,
+      "csv_line": 3591
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3590,
+      "expected": 3600,
+      "actual": 3601,
+      "csv_line": 3592
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3591,
+      "expected": 3601,
+      "actual": 3602,
+      "csv_line": 3593
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3592,
+      "expected": 3602,
+      "actual": 3603,
+      "csv_line": 3594
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3593,
+      "expected": 3603,
+      "actual": 3604,
+      "csv_line": 3595
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3594,
+      "expected": 3604,
+      "actual": 3605,
+      "csv_line": 3596
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3595,
+      "expected": 3605,
+      "actual": 3606,
+      "csv_line": 3597
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3596,
+      "expected": 3606,
+      "actual": 3607,
+      "csv_line": 3598
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3597,
+      "expected": 3607,
+      "actual": 3608,
+      "csv_line": 3599
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3598,
+      "expected": 3608,
+      "actual": 3609,
+      "csv_line": 3600
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3599,
+      "expected": 3609,
+      "actual": 3610,
+      "csv_line": 3601
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3600,
+      "expected": 3610,
+      "actual": 3611,
+      "csv_line": 3602
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3601,
+      "expected": 3611,
+      "actual": 3612,
+      "csv_line": 3603
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3602,
+      "expected": 3612,
+      "actual": 3613,
+      "csv_line": 3604
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3603,
+      "expected": 3613,
+      "actual": 3614,
+      "csv_line": 3605
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3604,
+      "expected": 3614,
+      "actual": 3615,
+      "csv_line": 3606
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3605,
+      "expected": 3615,
+      "actual": 3616,
+      "csv_line": 3607
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3606,
+      "expected": 3616,
+      "actual": 3617,
+      "csv_line": 3608
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3607,
+      "expected": 3617,
+      "actual": 3618,
+      "csv_line": 3609
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3608,
+      "expected": 3618,
+      "actual": 3619,
+      "csv_line": 3610
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3609,
+      "expected": 3619,
+      "actual": 3620,
+      "csv_line": 3611
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3610,
+      "expected": 3620,
+      "actual": 3621,
+      "csv_line": 3612
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3611,
+      "expected": 3621,
+      "actual": 3622,
+      "csv_line": 3613
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3612,
+      "expected": 3622,
+      "actual": 3623,
+      "csv_line": 3614
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3613,
+      "expected": 3623,
+      "actual": 3624,
+      "csv_line": 3615
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3614,
+      "expected": 3624,
+      "actual": 3625,
+      "csv_line": 3616
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3615,
+      "expected": 3625,
+      "actual": 3626,
+      "csv_line": 3617
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3616,
+      "expected": 3626,
+      "actual": 3627,
+      "csv_line": 3618
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3617,
+      "expected": 3627,
+      "actual": 3628,
+      "csv_line": 3619
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3618,
+      "expected": 3628,
+      "actual": 3629,
+      "csv_line": 3620
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3619,
+      "expected": 3629,
+      "actual": 3630,
+      "csv_line": 3621
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3620,
+      "expected": 3630,
+      "actual": 3631,
+      "csv_line": 3622
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3621,
+      "expected": 3631,
+      "actual": 3632,
+      "csv_line": 3623
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3622,
+      "expected": 3632,
+      "actual": 3633,
+      "csv_line": 3624
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3623,
+      "expected": 3633,
+      "actual": 3634,
+      "csv_line": 3625
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3624,
+      "expected": 3634,
+      "actual": 3635,
+      "csv_line": 3626
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3625,
+      "expected": 3635,
+      "actual": 3636,
+      "csv_line": 3627
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3626,
+      "expected": 3636,
+      "actual": 3637,
+      "csv_line": 3628
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3627,
+      "expected": 3637,
+      "actual": 3638,
+      "csv_line": 3629
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3628,
+      "expected": 3638,
+      "actual": 3639,
+      "csv_line": 3630
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3629,
+      "expected": 3639,
+      "actual": 3640,
+      "csv_line": 3631
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3630,
+      "expected": 3640,
+      "actual": 3641,
+      "csv_line": 3632
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3631,
+      "expected": 3641,
+      "actual": 3642,
+      "csv_line": 3633
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3632,
+      "expected": 3642,
+      "actual": 3643,
+      "csv_line": 3634
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3633,
+      "expected": 3643,
+      "actual": 3644,
+      "csv_line": 3635
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3634,
+      "expected": 3644,
+      "actual": 3645,
+      "csv_line": 3636
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3635,
+      "expected": 3645,
+      "actual": 3646,
+      "csv_line": 3637
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3636,
+      "expected": 3646,
+      "actual": 3647,
+      "csv_line": 3638
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3637,
+      "expected": 3647,
+      "actual": 3648,
+      "csv_line": 3639
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3638,
+      "expected": 3648,
+      "actual": 3649,
+      "csv_line": 3640
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3639,
+      "expected": 3649,
+      "actual": 3650,
+      "csv_line": 3641
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3640,
+      "expected": 3650,
+      "actual": 3651,
+      "csv_line": 3642
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3641,
+      "expected": 3651,
+      "actual": 3652,
+      "csv_line": 3643
+    },
+    {
+      "kind": "modular_sequence_mismatch",
+      "index": 3642,
+      "expected": 3652,
+      "actual": 3653,
+      "csv_line": 3644
+    }
+  ],
+  "error_samples_omitted": 6357,
+  "timestamp_source": "consumer_monotonic_ns (dt_ms is not used for acceptance)"
+}
